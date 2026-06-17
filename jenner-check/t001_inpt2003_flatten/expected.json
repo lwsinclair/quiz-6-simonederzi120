@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-17T21:25:00Z",
+  "_captured_run_id": "r_019ed7798e927d208086e3730c9cd658",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote inpt2003 (8 rows, 4 columns).",
+    "2 duplicate observations were deleted.",
+    "Wrote flatinpt2003 (6 rows, 5 columns).",
+    "PROC PRINT completed: 6 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

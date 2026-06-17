@@ -1,0 +1,48 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA nencounter
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote nencounter (24 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA inpt2003
+
+
+NOTE: Read 24 rows from nencounter.
+NOTE: Wrote inpt2003 (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=inpt2003
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 8 rows from inpt2003.
+NOTE: Wrote inpt2003s (8 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=inpt2003s
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables
+NOTE: PROC SORT data=inpt2003s
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: 2 duplicate observations were deleted.
+NOTE: Read 8 rows from inpt2003s.
+NOTE: Wrote inpt2003s (6 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA flatinpt2003
+
+
+NOTE: Read 6 rows from inpt2003s.
+NOTE: Wrote flatinpt2003 (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=flatinpt2003
+
+NOTE: PROC PRINT completed: 6 observations printed, 5 variables

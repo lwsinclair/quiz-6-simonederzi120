@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_freq_encounters",
+  "source_file": "Derzi_Simone_EPI 5143 quiz6.sas",
+  "source_blob_sha": "17ddb915815abb59ac1ab1661020fdcf71864534",
+  "source_commit": "5da3cc69b84b7c00f4126badb470e230ff254966",
+  "tier": "mock_data",
+  "notes": "Question D: number of inpatient/emergency encounters per patient in 2003 and the frequency distribution of that count. Builds a per-patient count with first./last. and count+1 over a BY group, then PROC FREQ on it (TABLES narrowed to count to keep the listing focused). External quiz6.nencounter replaced by the shared 24-row mock in autoexec.sas; only libname/path references were rewritten to WORK."
+}

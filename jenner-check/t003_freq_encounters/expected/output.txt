@@ -1,0 +1,8 @@
+                                                   The FREQ Procedure
+
+                                   Cumulative    Cumulative
+count    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1                6     54.55            6        54.55
+2                3     27.27            9        81.82
+3                2     18.18           11       100.00

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-17T21:26:00Z",
+  "_captured_run_id": "r_019ed77a575f7be2b85a0944d2c60439",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote eithertype",
+    "duplicate observations were deleted.",
+    "Wrote flateithertype (11 rows",
+    "PROC PRINT completed: 11 observations printed"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

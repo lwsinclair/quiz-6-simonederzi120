@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_eithertype_flatten",
+  "source_file": "Derzi_Simone_EPI 5143 quiz6.sas",
+  "source_blob_sha": "17ddb915815abb59ac1ab1661020fdcf71864534",
+  "source_commit": "5da3cc69b84b7c00f4126badb470e230ff254966",
+  "tier": "mock_data",
+  "notes": "Question C: count patients with >=1 inpatient OR emergency encounter starting in 2003. Compound WHERE/IF filter on encvisittypecd, PROC SORT NODUPKEY to one row per patient, and a first./last. + RETAIN flatten as a cross-check. External quiz6.nencounter replaced by the shared 24-row mock in autoexec.sas; only libname/path references were rewritten to WORK."
+}
